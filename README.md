@@ -11,9 +11,9 @@ conda env create -f environment.yaml
 
 # Desription
 
-The purpose of this project is to improve the accuracy of Speech to Text model transcription by providing additional context. This project tests and compared contextual and non-contextual cases. In the base code, a contextual case includes the full audio file while the non-contextual case only uses the second half of the audio file. The accuracy is then based on the overall WER.
+The purpose of this project is to improve the accuracy of Speech to Text model transcription by providing additional context. This project tests and compares contextual and non-contextual cases. In the base code, a contextual case includes the full audio file while the non-contextual case only uses the second half of the audio file. The accuracy is then based on the final WER for each.
 
-This implemented through use of OpenAI's Whisper-small model and OpenSLR's librispeech_asr dataset. Once the model and dataset are loaded, the code tests the contextual case and then the non-contextual case, before outputting the final WER percentages for each.
+This is implemented through use of OpenAI's Whisper-small model and OpenSLR's librispeech_asr dataset provided via Hugging Face. Once the model and dataset are loaded, the code tests the contextual case and then the non-contextual case, before outputting the final WER percentages for each.
 
 # Running
 
