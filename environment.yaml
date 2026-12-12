@@ -1,0 +1,7 @@
+name: hart-project
+
+dependencies:
+ - transformers
+ - pytorch
+ - datasets
+ - torchcodec
