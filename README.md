@@ -9,7 +9,7 @@ To set up the proper virtual environment, use the command:
 conda env create -f environment.yaml
 ```
 
-# Desription
+# Description
 
 The purpose of this project is to improve the accuracy of Speech to Text model transcription by providing additional context. This project tests and compares contextual and non-contextual cases. In the base code, a contextual case includes the full audio file while the non-contextual case only uses the second half of the audio file. The accuracy is then based on the final WER for each.
 
