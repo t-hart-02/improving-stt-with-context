@@ -1,4 +1,4 @@
-# improving-sst-with-context
+# improving-stt-with-context
 
 This is the final project code for Intro to Computational Linguistics.
 
@@ -25,6 +25,6 @@ To run the code, set up the virtual environment as discussed in Installation. In
 @misc{hart2026,
   author = {Taylor Hart},
   year = {2026},
-  title = {Improving SST With Context}
+  title = {Improving STT With Context}
 }
 ```
