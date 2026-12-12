@@ -4,8 +4,10 @@ This is the final project code for Intro to Computational Linguistics.
 
 # Installation
 
-To set up the proper virtual environment, use the command: 
+To set up the proper virtual environment, use the command:
+```
 conda env create -f environment.yaml
+```
 
 # Desription
 
@@ -19,9 +21,10 @@ To run the code, set up the virtual environment as discussed in Installation. In
 
 # Citation
 
+```
 @misc{hart2026,
   author = {Taylor Hart},
   year = {2026},
   title = {Improving SST With Context}
 }
-
+```
